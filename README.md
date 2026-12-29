@@ -4,7 +4,7 @@ Cover images and avatars served by https://variantdesign.xyz. They are kept apar
 [variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) so that
 installing the skill does not download them.
 
-- `covers/<reference id>-<hash>-640.webp` and `-1280.webp`: a cover at two widths.
+- `covers/<reference id>-<hash>-<width>.webp`: a cover at four widths, 360, 640, 960 and 1280 px.
 - `covers/avatar-<hash>.webp`: an author's avatar, at most 84 px wide.
 
 The files are written by `website/scripts/covers.mjs` in variant-design-skill, and the
